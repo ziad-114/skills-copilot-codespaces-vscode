@@ -1,0 +1,12 @@
+{
+  "name": "skills-copilot-codespaces-vscode",
+  "version": "1.0.0",
+  "description": "A simple web server project",
+  "main": "comments.js",
+  "scripts": {
+    "start": "node comments.js"
+  },
+  "keywords": ["hello there"],
+  "author": "ziad",
+  "license": "ISC"
+}
